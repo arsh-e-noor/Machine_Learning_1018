@@ -118,10 +118,3 @@ Final estimator coefficients — **gb 0.7534**, rf 0.1565, ridge 0.0971, so the
 stack trusts Gradient Boosting most.
 
 ---
-
-## Notes
-
-- `xgboost` is required: `pip install xgboost`
-- The slides use seaborn; matplotlib is used instead so seaborn is not needed
-- The slides load the electricity data with `fetch_openml`; a local CSV copy
-  is included so everything runs offline

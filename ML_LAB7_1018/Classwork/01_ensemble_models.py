@@ -3,7 +3,7 @@
 #  Registration No. : 23-NTU-CS-1018
 #  Section          : BSCS 7th A
 #  Course           : Machine Learning Lab
-#  Lab              : Lab 07  -  Class Work
+#  Lab              : Lab 07
 # ============================================================================
 
 import os
