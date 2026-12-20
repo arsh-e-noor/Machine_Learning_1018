@@ -1,0 +1,18 @@
+
+venv/
+.venv/
+env/
+ENV/
+
+# API keys and secrets - never commit these either
+.streamlit/secrets.toml
+.env
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Cached embedding model downloads
+.cache/

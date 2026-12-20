@@ -1,0 +1,11 @@
+# Class Work (Streamlit RAG app)
+streamlit
+pypdf
+sentence-transformers
+google-genai
+numpy
+
+# Home Task (FastAPI version) - adds these three
+fastapi
+uvicorn
+python-multipart

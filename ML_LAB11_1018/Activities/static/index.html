@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+      Name             : ARSHENOOR
+      Registration No. : 23-NTU-CS-1018
+      Section          : BSCS 7th A
+      Course           : Machine Learning Lab
+      Lab              : Lab 11  -  Home Task (RAG Activity)
+      File             : index.html  -  the interface
+     ========================================================================== -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG PDF Reader</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>RAG-Based PDF Reader</h1>
+    <p class="subtitle">FastAPI + HTML/CSS/JavaScript &nbsp;|&nbsp; ArsheNoor &nbsp;|&nbsp; 23-NTU-CS-1018 &nbsp;|&nbsp; BSCS 7th A</p>
+  </header>
+
+  <main>
+
+    <!-- ---------- Step 1: upload the PDF ---------- -->
+    <section class="card">
+      <h2><span class="step">1</span> Upload a PDF</h2>
+
+      <div class="row">
+        <input type="file" id="pdfFile" accept="application/pdf">
+        <button id="uploadBtn" class="btn">Upload</button>
+      </div>
+
+      <div id="uploadStatus" class="status"></div>
+    </section>
+
+    <!-- ---------- Step 2: key and question ---------- -->
+    <section class="card">
+      <h2><span class="step">2</span> Ask a question</h2>
+
+      <label for="apiKey">Gemini API key</label>
+      <input type="password" id="apiKey" placeholder="AIza...">
+
+      <label for="question">Your question</label>
+      <input type="text" id="question" placeholder="e.g. What dataset was used?">
+
+      <button id="askBtn" class="btn btn-primary">Ask</button>
+
+      <div id="askStatus" class="status"></div>
+    </section>
+
+    <!-- ---------- Step 3: the results ---------- -->
+    <section class="card" id="answerCard" hidden>
+      <h2><span class="step">3</span> Generated Answer</h2>
+      <div id="answer" class="answer"></div>
+    </section>
+
+    <section class="card" id="contextCard" hidden>
+      <h2>Retrieved Context <span class="hint">the 3 closest chunks, shown so the answer can be checked</span></h2>
+      <div id="context"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>The answer is generated only from the retrieved chunks above it.</p>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

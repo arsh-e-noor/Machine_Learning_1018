@@ -1,0 +1,237 @@
+/* ==========================================================================
+    Name             : ARSHENOOR
+    Registration No. : 23-NTU-CS-1018
+    Section          : BSCS 7th A
+    Course           : Machine Learning Lab
+    Lab              : Lab 11  -  Home Task (RAG Activity)
+    File             : style.css
+   ========================================================================== */
+
+:root {
+  --ink:        #16283c;
+  --teal:       #0f766e;
+  --teal-dark:  #115e59;
+  --line:       #d9e0e7;
+  --bg:         #f4f6f8;
+  --card:       #ffffff;
+  --muted:      #5b6b7c;
+  --red:        #b4232a;
+  --amber:      #8a5a00;
+  --green:      #1a6b3c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 16px 48px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+header {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 0 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  letter-spacing: -0.015em;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+main {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* ---------- cards ---------- */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+}
+
+.card h2 {
+  margin: 0 0 14px;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.hint {
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ---------- form controls ---------- */
+label {
+  display: block;
+  margin: 12px 0 5px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background: #fff;
+  color: var(--ink);
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  outline: 2px solid var(--teal);
+  outline-offset: -1px;
+  border-color: var(--teal);
+}
+
+input[type="file"] {
+  flex: 1;
+  min-width: 0;
+  padding: 9px;
+  border: 1px dashed var(--line);
+  border-radius: 7px;
+  background: #fff;
+  font-size: 0.9rem;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  padding: 10px 20px;
+  border: 1px solid var(--teal);
+  border-radius: 7px;
+  background: #fff;
+  color: var(--teal);
+  font-size: 0.92rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn:hover:not(:disabled) { background: #e6f2f1; }
+
+.btn-primary {
+  margin-top: 16px;
+  background: var(--teal);
+  color: #fff;
+}
+
+.btn-primary:hover:not(:disabled) { background: var(--teal-dark); }
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* ---------- status messages ---------- */
+.status {
+  margin-top: 12px;
+  font-size: 0.88rem;
+  min-height: 1.2em;
+}
+
+.status.ok      { color: var(--green); font-weight: 600; }
+.status.error   { color: var(--red);   font-weight: 600; }
+.status.warn    { color: var(--amber); font-weight: 600; }
+.status.loading { color: var(--muted); }
+
+/* a small spinner next to the loading message */
+.spinner {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  margin-right: 7px;
+  border: 2px solid var(--line);
+  border-top-color: var(--teal);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  vertical-align: -2px;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner { animation-duration: 2s; }
+}
+
+/* ---------- results ---------- */
+.answer {
+  background: #eef6f5;
+  border-left: 4px solid var(--teal);
+  padding: 14px 16px;
+  border-radius: 0 7px 7px 0;
+  white-space: pre-wrap;
+}
+
+.chunk {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  background: #fafbfc;
+}
+
+.chunk-head {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--teal);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.chunk-text {
+  font-size: 0.88rem;
+  color: #33475b;
+  margin: 0;
+}
+
+footer {
+  max-width: 860px;
+  margin: 24px auto 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-align: center;
+}
